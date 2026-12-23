@@ -10,7 +10,7 @@ A standalone desktop application developed with **Python**, **CustomTkinter**, a
 
 ## 1. Project Description
 
-The **Vehicle Maintenance Management System** helps individual vehicle owners, small business fleet coordinators, and independent workshops keep vehicles safe, reliable, and cost-effective. It tracks vehicle details and current odometer readings, evaluates time- and mileage-based preventive maintenance schedules automatically (*Overdue*, *Due Soon*, *Up to Date*), logs completed repairs with full cost breakdowns, enforces multi-layer input validation and relational integrity, and exports formatted reports to CSV and plain text files.
+The **Vehicle Maintenance Management System** helps individual vehicle owners, small business fleet coordinators, and independent workshops keep vehicles safe, reliable, and cost-effective. It tracks vehicle details and current odometer readings, evaluates time- and mileage-based preventive maintenance schedules automatically (_Overdue_, _Due Soon_, _Up to Date_), logs completed repairs with full cost breakdowns, enforces multi-layer input validation and relational integrity, and exports formatted reports to CSV and plain text files.
 
 All data is stored persistently on the local workstation in a normalized **SQLite 3** database with zero server configuration required.
 
@@ -23,7 +23,7 @@ The application provides **8 integrated GUI screens** (all backed by live SQLite
 1. **Dashboard (`gui/views/dashboard_view.py`)** — Live KPI cards (total/active vehicles, completed services, total expenses, overdue and due-soon counts), prioritized alerts panel, recent service activity (latest 5 logs), quick-create buttons, and a live sidebar alert badge.
 2. **Vehicles (`gui/views/vehicles_view.py`)** — Full CRUD, automatic plate/VIN normalization, lifecycle status (`Active`, `Inactive`, `Sold`), quick odometer update dialog, controlled odometer-rollback checkbox, search/status filtering, jump-to-history, and guarded deletion (`ON DELETE RESTRICT` blocks deleting vehicles with service history).
 3. **Maintenance Records (`gui/views/maintenance_view.py`)** — Full CRUD, keyword/vehicle/category/date-range filters, live filtered cost total, duplicate-entry warning, schedule pre-fill support, and **atomic service logging** (inserts record, bumps odometer if higher, marks linked schedule `Completed`, and auto-renews recurring schedules).
-4. **Maintenance Scheduling (`gui/views/schedules_view.py`)** — Full CRUD for date- and/or odometer-based tasks, dynamic urgency classification and sorting, recurrence intervals (days/km), *Project Future* recurring milestone viewer (`while` loop), *Mark Completed* workflow, Cancel/reactivate status support, and status/urgency/keyword filtering.
+4. **Maintenance Scheduling (`gui/views/schedules_view.py`)** — Full CRUD for date- and/or odometer-based tasks, dynamic urgency classification and sorting, recurrence intervals (days/km), _Project Future_ recurring milestone viewer (`while` loop), _Mark Completed_ workflow, Cancel/reactivate status support, and status/urgency/keyword filtering.
 5. **Service History (`gui/views/history_view.py`)** — Per-vehicle chronological timeline (`Newest First` / `Oldest First`), 4 summary KPI cards, set-based category coverage summary (serviced vs. scheduled not yet completed), and row-click detail inspector.
 6. **Expenses (`gui/views/expenses_view.py`)** — Filtered KPI totals (total, count, average, highest single expense), visual spending-by-category progress bars, spending-by-vehicle table, and monthly (`YYYY-MM`) breakdown table.
 7. **Reports (`gui/views/reports_view.py`)** — Generates **Maintenance Summary** and **Expense Summary** reports scoped by vehicle and optional date range, with formatted monospace preview, empty-data notices, auto-refresh on option change, and **UTF-8 CSV / TXT export** via native Save dialogs.
@@ -33,13 +33,13 @@ The application provides **8 integrated GUI screens** (all backed by live SQLite
 
 ## 3. Technologies Used
 
-| Component | Technology | Verified Version |
-|---|---|---|
-| Programming Language | Python | `3.14.7` *(requires `3.10+`)* |
-| GUI Framework | CustomTkinter *(with `darkdetect`, `packaging`)* | `6.0.0` |
-| Database Engine | SQLite (via built-in `sqlite3`) | `3.50.4` |
-| Testing & QA | `unittest`, `unittest.mock`, `ast`, `compileall` | Standard Library |
-| Configuration & Export | `json`, `csv`, `logging`, `pathlib`, `datetime`, `re`, `math`, `dataclasses`, `contextlib`, `tkinter` | Standard Library |
+| Component              | Technology                                                                                            | Verified Version              |
+| ---------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------- |
+| Programming Language   | Python                                                                                                | `3.14.7` _(requires `3.10+`)_ |
+| GUI Framework          | CustomTkinter _(with `darkdetect`, `packaging`)_                                                      | `6.0.0`                       |
+| Database Engine        | SQLite (via built-in `sqlite3`)                                                                       | `3.50.4`                      |
+| Testing & QA           | `unittest`, `unittest.mock`, `ast`, `compileall`                                                      | Standard Library              |
+| Configuration & Export | `json`, `csv`, `logging`, `pathlib`, `datetime`, `re`, `math`, `dataclasses`, `contextlib`, `tkinter` | Standard Library              |
 
 ---
 
@@ -137,8 +137,8 @@ vehicle_maintenance_system/
 
 ## 5. Installation Requirements
 
-- **Operating System:** Windows 10/11 *(also compatible with macOS and Linux)*
-- **Python:** **Python 3.10 or newer** *(verified on Python `3.14.7`)*
+- **Operating System:** Windows 10/11 _(also compatible with macOS and Linux)_
+- **Python:** **Python 3.10 or newer** _(verified on Python `3.14.7`)_
 - **Tkinter:** Included with standard Python installations on Windows
 - **Disk / Network:** Minimal local disk space; **internet is only needed once** during `pip install` — the app itself runs **100% offline**
 
@@ -147,13 +147,16 @@ vehicle_maintenance_system/
 ## 6. Python Dependencies
 
 ### Third-Party Package (`requirements.txt`)
-- `customtkinter>=5.2.0` *(verified with `customtkinter==6.0.0`, which automatically installs `darkdetect==0.8.0` and `packaging==26.4`)*
+
+- `customtkinter>=5.2.0` _(verified with `customtkinter==6.0.0`, which automatically installs `darkdetect==0.8.0` and `packaging==26.4`)_
 
 ### Optional Packages (Not Required for Current Build)
-- `pillow>=10.0.0` *(only if adding custom PNG icons to `resources/icons/`)*
-- `matplotlib>=3.8.0` *(only if adding embedded chart figures later)*
+
+- `pillow>=10.0.0` _(only if adding custom PNG icons to `resources/icons/`)_
+- `matplotlib>=3.8.0` _(only if adding embedded chart figures later)_
 
 ### Built-In Standard Library Modules
+
 `sqlite3`, `tkinter`, `datetime`, `json`, `csv`, `pathlib`, `logging`, `unittest`, `contextlib`, `dataclasses`, `math`, `re`, `ast`
 
 ---
@@ -176,7 +179,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-*(On macOS/Linux, activate the virtual environment with `source .venv/bin/activate` and use `python3` if needed.)*
+_(On macOS/Linux, activate the virtual environment with `source .venv/bin/activate` and use `python3` if needed.)_
 
 **Quick dependency verification:**
 
@@ -227,6 +230,7 @@ No external database server or manual setup is required. On first startup, `Data
 5. Generates `data/settings.json` from `resources/default_settings.json` if missing (and safely resets invalid/corrupted settings to defaults).
 
 ### Optional Manual Creation Script
+
 A standalone SQL script matching `database/connection.py` identically is provided at [database/schema.sql](database/schema.sql). To inspect or initialize a fresh SQLite database manually with Python:
 
 ```powershell
@@ -234,6 +238,7 @@ python -c "import sqlite3, pathlib; c = sqlite3.connect('data/manual_test.db'); 
 ```
 
 ### Starting Fresh or Reloading Sample Data
+
 On first launch of an empty database, `main.py` automatically seeds **fictional, clearly marked sample data** (`DEMO-*` plates, `(Sample)` workshops, `SMP-*` invoices, `[SAMPLE]` notes) **once** and records `sample_data_seeded: true` in `data/settings.json` so restarts never duplicate rows or overwrite user data.
 
 - Use **Settings → Load Sample Data** (or `python main.py --seed-sample`) to restore any missing sample rows safely alongside your own records.
@@ -244,13 +249,15 @@ On first launch of an empty database, `main.py` automatically seeds **fictional,
 
 ## 10. Team Members & Academic Integrity
 
-| # | Name | Student ID | Assigned Responsibilities / Contribution |
-|---|---|---|---|
-| 1 | `[Member 1 Full Name]` | `[Student ID]` | `[e.g., Database Layer, Models & Schema Tests]` |
-| 2 | `[Member 2 Full Name]` | `[Student ID]` | `[e.g., Business Logic Services, Utilities & Service Tests]` |
-| 3 | `[Member 3 Full Name — Optional]` | `[Student ID]` | `[e.g., CustomTkinter GUI, Integration, Documentation & QA]` |
+| #   | Name                  | Student ID | Assigned Responsibilities / Contribution                       |
+| --- | --------------------- | ---------- | -------------------------------------------------------------- |
+| 1   | Ahmed Wael Mohamed    | 2124071    | Database Layer, Models & Schema Tests                          |
+| 2   | Ziad Alaa Elshenawy   | 2124393    | Business Logic, Validators, Exception Handling & Related Tests |
+| 3   | Mohamed Ahmed Mohamed | 2124210    | CustomTkinter GUI, Dashboard Charts & Integration              |
+| 4   | Kirolles Emil William | 2124261    | Analytics, Reports, CSV/JSON Import/Export, Documentation & QA |
 
 ### Acknowledgments
+
 - **External Libraries:** `CustomTkinter` (`darkdetect`, `packaging`) — see [resources/credits.txt](resources/credits.txt).
 - **Datasets:** None; all records are created dynamically by the user at runtime.
-- **AI-Assisted Tools Disclosure *(IT301 Section 13)*:** `[Update before final submission to describe any AI tools used for planning, coding assistance, debugging, or documentation review.]`
+- **AI-Assisted Tools Disclosure _(IT301 Section 13)_:** `[Update before final submission to describe any AI tools used for planning, coding assistance, debugging, or documentation review.]`
