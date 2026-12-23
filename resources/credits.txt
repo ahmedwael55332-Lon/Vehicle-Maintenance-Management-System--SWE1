@@ -1,0 +1,7 @@
+Resource Credits & Attributions
+================================
+List any external icons, images, fonts, or third-party assets added to
+resources/icons/ here to comply with IT301 academic integrity guidelines.
+
+- CustomTkinter GUI framework: https://github.com/TomSchimansky/CustomTkinter
+- (No external icon files added yet.)

@@ -1,0 +1,7 @@
+# IT301 - Vehicle Maintenance Management System
+# Required third-party dependencies
+customtkinter>=5.2.0
+
+# Optional packages (install later only if needed)
+# pillow>=10.0.0      # For custom PNG icons/images in resources/icons/
+# matplotlib>=3.8.0   # For embedded dashboard/report charts

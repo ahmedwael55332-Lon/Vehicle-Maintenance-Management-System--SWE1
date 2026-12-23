@@ -1,0 +1,10 @@
+{
+    "app_name": "Vehicle Maintenance Management System",
+    "currency_symbol": "$",
+    "distance_unit": "km",
+    "due_soon_days": 14,
+    "due_soon_km": 500,
+    "appearance_mode": "System",
+    "color_theme": "blue",
+    "sample_data_seeded": false
+}
