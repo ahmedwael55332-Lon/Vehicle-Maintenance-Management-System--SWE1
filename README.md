@@ -250,11 +250,11 @@ On first launch of an empty database, `main.py` automatically seeds **fictional,
 ## 10. Team Members & Academic Integrity
 
 | #   | Name                  | Student ID | Assigned Responsibilities / Contribution                       |
-| --- | --------------------- | ---------- | -------------------------------------------------------------- |
+| --- | --------------------- | ---------- | -------------------------------------------------------------- | --- |
 | 1   | Ahmed Wael Mohamed    | 2124071    | Database Layer, Models & Schema Tests                          |
 | 2   | Ziad Alaa Elshenawy   | 2124393    | Business Logic, Validators, Exception Handling & Related Tests |
 | 3   | Mohamed Ahmed Mohamed | 2124210    | CustomTkinter GUI, Dashboard Charts & Integration              |
-| 4   | Kirolles Emil William | 2124261    | Analytics, Reports, CSV/JSON Import/Export, Documentation & QA |
+| 4   | Kirolles Emil William | 2124261    | Analytics, Reports, CSV/JSON Import/Export, Documentation & QA | x   |
 
 ### Acknowledgments
 
