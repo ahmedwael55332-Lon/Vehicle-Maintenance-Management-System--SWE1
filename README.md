@@ -261,3 +261,4 @@ On first launch of an empty database, `main.py` automatically seeds **fictional,
 - **External Libraries:** `CustomTkinter` (`darkdetect`, `packaging`) — see [resources/credits.txt](resources/credits.txt).
 - **Datasets:** None; all records are created dynamically by the user at runtime.
 - **AI-Assisted Tools Disclosure _(IT301 Section 13)_:** `[Update before final submission to describe any AI tools used for planning, coding assistance, debugging, or documentation review.]`
+  M was here
